@@ -1,4 +1,4 @@
-class HelloWorld
+class HelloWorldSimple
 {
 	public static void main(String[] args)
 	{

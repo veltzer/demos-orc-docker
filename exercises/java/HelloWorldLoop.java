@@ -1,4 +1,4 @@
-class HelloWorld
+class HelloWorldLoop
 {
 	public static void main(String[] args)
 	{
