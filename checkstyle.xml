@@ -1,13 +1,17 @@
 <?xml version="1.0"?>
 <!-- Checkstyle config, shared fleet-wide (rsmultigit check same): checks of
      correctness and design (unused imports, fall-through, equals/hashCode,
-     empty blocks, modifier order, ...), no formatting rules. -->
+     empty blocks, modifier order, ...), no formatting rules.
+     @SuppressWarnings("checkstyle:Name") on a method, field or class opts
+     that one place out of one check, for code that is right as it is. -->
 <!DOCTYPE module PUBLIC "-//Checkstyle//DTD Checkstyle Configuration 1.3//EN" "https://checkstyle.org/dtds/configuration_1_3.dtd">
 <module name="Checker">
   <module name="NewlineAtEndOfFile"/>
+  <module name="SuppressWarningsFilter"/>
   <module name="TreeWalker">
     <module name="ArrayTypeStyle"/>
     <module name="CovariantEquals"/>
+    <module name="DeclarationOrder"/>
     <module name="DefaultComesLast"/>
     <module name="EmptyBlock"/>
     <module name="EmptyCatchBlock"/>
@@ -15,6 +19,8 @@
     <module name="EqualsHashCode"/>
     <module name="FallThrough"/>
     <module name="FinalClass"/>
+    <module name="IllegalCatch"/>
+    <module name="IllegalThrows"/>
     <module name="InnerAssignment"/>
     <module name="MissingSwitchDefault"/>
     <module name="ModifiedControlVariable"/>
@@ -30,6 +36,8 @@
     <module name="SimplifyBooleanExpression"/>
     <module name="SimplifyBooleanReturn"/>
     <module name="StringLiteralEquality"/>
+    <module name="SuppressWarningsHolder"/>
+    <module name="UnnecessaryParentheses"/>
     <module name="UnnecessarySemicolonAfterTypeMemberDeclaration"/>
     <module name="UnusedImports"/>
     <module name="UpperEll"/>
