@@ -42,6 +42,7 @@
     <module name="MultipleVariableDeclarations"/>
     <module name="MutableException"/>
     <module name="NestedForDepth"/>
+    <module name="NestedIfDepth"/>
     <module name="NestedTryDepth"/>
     <module name="NoClone"/>
     <module name="NoFinalizer"/>
